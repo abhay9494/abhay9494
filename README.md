@@ -60,4 +60,4 @@ My Chrome extension fills job applications page by page and never presses Submit
 <a href="https://abhay9494.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/pill-portfolio-line.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/pill-portfolio-line.svg"><img src="assets/dark/pill-portfolio-line.svg" alt="abhay9494.github.io" height="44"></picture></a>
 </p>
 
-<a href="https://abhay9494.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/footer.svg"><img src="assets/dark/footer.svg" alt="Abhay Prasad · © 2026" width="100%"></picture></a>
+<a href="https://abhay9494.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/footer.svg"><img src="assets/dark/footer.svg" alt="Abhay Prasad · © 2027" width="100%"></picture></a>
